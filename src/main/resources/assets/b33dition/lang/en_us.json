@@ -1,0 +1,13 @@
+{
+  "itemGroup.b33dition": "Example Mod Tab",
+  "block.b33dition.example_block": "Example Block",
+  "item.b33dition.example_item": "Example Item",
+
+  "b33dition.configuration.title": "B33dition Configs",
+  "b33dition.configuration.section.b33dition.common.toml": "B33dition Configs",
+  "b33dition.configuration.section.b33dition.common.toml.title": "B33dition Configs",
+  "b33dition.configuration.items": "Item List",
+  "b33dition.configuration.logDirtBlock": "Log Dirt Block",
+  "b33dition.configuration.magicNumberIntroduction": "Magic Number Text",
+  "b33dition.configuration.magicNumber": "Magic Number"
+}
