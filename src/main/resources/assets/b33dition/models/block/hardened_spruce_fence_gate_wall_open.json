@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/template_fence_gate_wall_open",
+  "textures": {
+    "texture": "b33dition:block/hardened_spruce/hardened_spruce_planks"
+  }
+}

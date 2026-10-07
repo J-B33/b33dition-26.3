@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/fence_post",
+  "textures": {
+    "texture": "b33dition:block/hardened_spruce/hardened_spruce_planks"
+  }
+}

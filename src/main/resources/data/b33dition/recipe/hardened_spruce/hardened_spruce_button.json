@@ -4,9 +4,7 @@
     "#"
   ],
   "key": {
-    "#": {
-      "item": "b33dition:hardened_spruce_plank"
-    }
+    "#": "b33dition:hardened_spruce_plank"
   },
   "result": {
     "id": "b33dition:hardened_spruce_button",

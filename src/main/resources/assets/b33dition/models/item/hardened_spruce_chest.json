@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/template_chest",
+  "textures": {
+    "particle": "b33dition:block/hardened_spruce/hardened_spruce_planks"
+  }
+}

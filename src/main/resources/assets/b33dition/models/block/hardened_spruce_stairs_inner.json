@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/inner_stairs",
+  "textures": {
+    "bottom": "b33dition:block/hardened_spruce/hardened_spruce_planks",
+    "side": "b33dition:block/hardened_spruce/hardened_spruce_planks",
+    "top": "b33dition:block/hardened_spruce/hardened_spruce_planks"
+  }
+}

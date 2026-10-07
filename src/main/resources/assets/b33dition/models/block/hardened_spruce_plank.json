@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "b33dition:block/hardened_spruce/hardened_spruce_planks"
+  }
+}

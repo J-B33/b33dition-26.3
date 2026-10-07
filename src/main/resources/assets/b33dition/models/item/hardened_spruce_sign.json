@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "b33dition:block/hardened_spruce/hardened_spruce_sign_item"
+  }
+}

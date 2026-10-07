@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/button",
+  "textures": {
+    "texture": "b33dition:block/hardened_spruce/hardened_spruce_planks"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/leaves",
+  "textures": {
+    "all": "b33dition:block/hardened_spruce/hardened_spruce_leaves"
+  }
+}

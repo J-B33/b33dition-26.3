@@ -1,9 +1,7 @@
 {
   "type": "minecraft:crafting_shapeless",
   "ingredients": [
-    {
-      "item": "b33dition:hardened_spruce"
-    }
+    "b33dition:hardened_spruce_log"
   ],
   "result": {
     "id": "b33dition:hardened_spruce_plank",

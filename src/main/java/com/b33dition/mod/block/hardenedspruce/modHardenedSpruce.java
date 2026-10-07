@@ -10,12 +10,14 @@ import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.ButtonBlock;
+import net.minecraft.world.level.block.SaplingBlock;
 import net.minecraft.world.level.block.CeilingHangingSignBlock;
 import net.minecraft.world.level.block.ChestBlock;
 import net.minecraft.world.level.block.DoorBlock;
 import net.minecraft.world.level.block.FenceBlock;
 import net.minecraft.world.level.block.FenceGateBlock;
 import net.minecraft.world.level.block.LeavesBlock;
+import net.minecraft.world.level.block.RotatedPillarBlock;
 import net.minecraft.world.level.block.SlabBlock;
 import net.minecraft.world.level.block.SoundType;
 import net.minecraft.world.level.block.StairBlock;
@@ -23,6 +25,7 @@ import net.minecraft.world.level.block.StandingSignBlock;
 import net.minecraft.world.level.block.TrapDoorBlock;
 import net.minecraft.world.level.block.WallSignBlock;
 import net.minecraft.world.level.block.WallHangingSignBlock;
+import net.minecraft.world.level.block.grower.TreeGrower;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.entity.BlockEntityTicker;
 import net.minecraft.world.level.block.entity.BlockEntityType;
@@ -49,21 +52,36 @@ public class modHardenedSpruce {
     public static final WoodType WOOD_TYPE =
             WoodType.register(new WoodType("b33dition:hardened_spruce", BLOCK_SET_TYPE));
 
-    public static final DeferredBlock<Block> hardened_spruce = BLOCKS.register(
-            "hardened_spruce",
-            id -> new Block(BlockBehaviour.Properties.of()
+    public static final DeferredBlock<RotatedPillarBlock> hardened_spruce_log = BLOCKS.register(
+            "hardened_spruce_log",
+            id -> new RotatedPillarBlock(BlockBehaviour.Properties.of()
                     .setId(ResourceKey.create(Registries.BLOCK, id))
+                    .mapColor(Blocks.SPRUCE_LOG.defaultMapColor())
                     .destroyTime(1.0f)
                     .explosionResistance(6.0f)
                     .sound(SoundType.WOOD)
                     .lightLevel(state -> 7)
-                    .overrideLootTable(lootTable("hardened_spruce"))
+                    .overrideLootTable(lootTable("hardened_spruce_log"))
             ));
     public static final DeferredBlock<Block> hardened_spruce_plank = BLOCKS.register(
             "hardened_spruce_plank",
             id -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS)
                     .setId(ResourceKey.create(Registries.BLOCK, id))
                     .overrideLootTable(lootTable("hardened_spruce_plank"))
+            ));
+    public static final DeferredBlock<SaplingBlock> hardened_spruce_sapling = BLOCKS.register(
+            "hardened_spruce_sapling",
+            id -> new SaplingBlock(TreeGrower.SPRUCE, BlockBehaviour.Properties.ofFullCopy(Blocks.SPRUCE_SAPLING)
+                    .setId(ResourceKey.create(Registries.BLOCK, id))
+                    .overrideLootTable(lootTable("hardened_spruce_sapling"))
+            ) {});
+    public static final DeferredBlock<Block> hardened_spruce_shelf = BLOCKS.register(
+            "hardened_spruce_shelf",
+            id -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.SPRUCE_PLANKS)
+                    .noOcclusion()
+                    .noCollision()
+                    .setId(ResourceKey.create(Registries.BLOCK, id))
+                    .overrideLootTable(lootTable("hardened_spruce_shelf"))
             ));
     public static final DeferredBlock<Block> hardened_spruce_door = BLOCKS.register(
             "hardened_spruce_door",

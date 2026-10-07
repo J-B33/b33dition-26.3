@@ -21,6 +21,8 @@ public class modTabs {
             event.accept(modItems.HARDENED_SPRUCE_SIGN_ITEM);
             event.accept(modItems.HARDENED_SPRUCE_HANGING_SIGN_ITEM);
             event.accept(modItems.HARDENED_SPRUCE_LEAVES_ITEM);
+            event.accept(modItems.HARDENED_SPRUCE_SAPLING_ITEM);
+            event.accept(modItems.HARDENED_SPRUCE_SHELF_ITEM);
             event.accept(modItems.HARDENED_SPRUCE_FENCE_ITEM);
             event.accept(modItems.HARDENED_SPRUCE_FENCE_GATE_ITEM);
             event.accept(modItems.HARDENED_SPRUCE_SLAB_ITEM);

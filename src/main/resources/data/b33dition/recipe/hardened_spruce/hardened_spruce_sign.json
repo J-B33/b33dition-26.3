@@ -6,12 +6,8 @@
     " S "
   ],
   "key": {
-    "#": {
-      "item": "b33dition:hardened_spruce_plank"
-    },
-    "S": {
-      "item": "minecraft:stick"
-    }
+    "#": "b33dition:hardened_spruce_plank",
+    "S": "minecraft:stick"
   },
   "result": {
     "id": "b33dition:hardened_spruce_sign",

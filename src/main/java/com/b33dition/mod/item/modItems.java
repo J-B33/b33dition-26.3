@@ -19,7 +19,7 @@ public class modItems {
     public static final DeferredItem<BlockItem> EXAMPLE_BLOCK_ITEM =
             ITEMS.registerSimpleBlockItem("example_block", modBlocks.EXAMPLE_BLOCK);
     public static final DeferredItem<BlockItem> HARDENED_SPRUCE_ITEM =
-            ITEMS.registerSimpleBlockItem("hardened_spruce", modHardenedSpruce.hardened_spruce);
+            ITEMS.registerSimpleBlockItem("hardened_spruce_log", modHardenedSpruce.hardened_spruce_log);
     public static final DeferredItem<BlockItem> HARDENED_SPRUCE_PLANK_ITEM =
             ITEMS.registerSimpleBlockItem("hardened_spruce_plank", modHardenedSpruce.hardened_spruce_plank);
     public static final DeferredItem<BlockItem> HARDENED_SPRUCE_DOOR_ITEM =
@@ -47,6 +47,10 @@ public class modItems {
             ));
     public static final DeferredItem<BlockItem> HARDENED_SPRUCE_LEAVES_ITEM =
             ITEMS.registerSimpleBlockItem("hardened_spruce_leaves", modHardenedSpruce.hardened_spruce_leaves);
+    public static final DeferredItem<BlockItem> HARDENED_SPRUCE_SAPLING_ITEM =
+            ITEMS.registerSimpleBlockItem("hardened_spruce_sapling", modHardenedSpruce.hardened_spruce_sapling);
+    public static final DeferredItem<BlockItem> HARDENED_SPRUCE_SHELF_ITEM =
+            ITEMS.registerSimpleBlockItem("hardened_spruce_shelf", modHardenedSpruce.hardened_spruce_shelf);
     public static final DeferredItem<BlockItem> HARDENED_SPRUCE_FENCE_ITEM =
             ITEMS.registerSimpleBlockItem("hardened_spruce_fence", modHardenedSpruce.hardened_spruce_fence);
     public static final DeferredItem<BlockItem> HARDENED_SPRUCE_FENCE_GATE_ITEM =

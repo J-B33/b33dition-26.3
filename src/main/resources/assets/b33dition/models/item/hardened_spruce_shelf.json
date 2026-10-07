@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/template_shelf_inventory",
+  "textures": {
+    "all": "b33dition:block/hardened_spruce/hardened_spruce_shelf",
+    "particle": "b33dition:block/hardened_spruce/hardened_spruce_log_top"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/template_sign_rot_3",
+  "textures": {
+    "all": "b33dition:block/hardened_spruce/hardened_spruce_sign",
+    "particle": "b33dition:block/hardened_spruce/hardened_spruce_planks"
+  }
+}
