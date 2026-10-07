@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    "b33dition:hardened_spruce",
+    "b33dition:hardened_spruce_plank",
+    "b33dition:hardened_spruce_door",
+    "b33dition:hardened_spruce_chest",
+    "b33dition:hardened_spruce_trapdoor",
+    "b33dition:hardened_spruce_sign",
+    "b33dition:hardened_spruce_wall_sign",
+    "b33dition:hardened_spruce_fence",
+    "b33dition:hardened_spruce_fence_gate",
+    "b33dition:hardened_spruce_slab",
+    "b33dition:hardened_spruce_stairs",
+    "b33dition:hardened_spruce_button"
+  ]
+}

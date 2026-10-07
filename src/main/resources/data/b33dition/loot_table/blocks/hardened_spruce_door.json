@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "condition": {
+            "type": "minecraft:match_block",
+            "blocks": "b33dition:hardened_spruce_door",
+            "state": {
+              "half": "lower"
+            }
+          },
+          "name": "b33dition:hardened_spruce_door"
+        }
+      ],
+      "rolls": 1
+    }
+  ],
+  "random_sequence": "b33dition:blocks/hardened_spruce_door"
+}
