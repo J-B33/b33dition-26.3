@@ -6,6 +6,7 @@ import net.minecraft.core.Direction;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.BlockItem;
+import net.minecraft.world.item.HangingSignItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.StandingAndWallBlockItem;
 import net.neoforged.bus.api.IEventBus;
@@ -36,6 +37,16 @@ public class modItems {
                             .setId(ResourceKey.create(Registries.ITEM, id))
                             .useBlockDescriptionPrefix()
             ));
+    public static final DeferredItem<HangingSignItem> HARDENED_SPRUCE_HANGING_SIGN_ITEM =
+            ITEMS.register("hardened_spruce_hanging_sign", id -> new HangingSignItem(
+                    modHardenedSpruce.hardened_spruce_hanging_sign.get(),
+                    modHardenedSpruce.hardened_spruce_wall_hanging_sign.get(),
+                    new Item.Properties()
+                            .setId(ResourceKey.create(Registries.ITEM, id))
+                            .useBlockDescriptionPrefix()
+            ));
+    public static final DeferredItem<BlockItem> HARDENED_SPRUCE_LEAVES_ITEM =
+            ITEMS.registerSimpleBlockItem("hardened_spruce_leaves", modHardenedSpruce.hardened_spruce_leaves);
     public static final DeferredItem<BlockItem> HARDENED_SPRUCE_FENCE_ITEM =
             ITEMS.registerSimpleBlockItem("hardened_spruce_fence", modHardenedSpruce.hardened_spruce_fence);
     public static final DeferredItem<BlockItem> HARDENED_SPRUCE_FENCE_GATE_ITEM =

@@ -12,6 +12,8 @@
     "b33dition:hardened_spruce_fence_gate",
     "b33dition:hardened_spruce_slab",
     "b33dition:hardened_spruce_stairs",
-    "b33dition:hardened_spruce_button"
+    "b33dition:hardened_spruce_button",
+    "b33dition:hardened_spruce_hanging_sign",
+    "b33dition:hardened_spruce_wall_hanging_sign"
   ]
 }
