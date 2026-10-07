@@ -14,6 +14,7 @@ import net.neoforged.fml.ModContainer;
 import net.neoforged.fml.event.lifecycle.FMLCommonSetupEvent;
 import net.neoforged.neoforge.common.NeoForge;
 import net.neoforged.neoforge.event.server.ServerStartingEvent;
+import com.b33dition.mod.block.entity.modBlockEntities;
 import com.b33dition.mod.block.modBlocks;
 import com.b33dition.mod.creative.modTabs;
 import com.b33dition.mod.item.modItems;
@@ -27,6 +28,7 @@ public class B33dition {
     public B33dition(IEventBus modEventBus, ModContainer modContainer) {
         // Register your abstracted classes here
         modBlocks.register(modEventBus);
+        modBlockEntities.register(modEventBus);
         modItems.register(modEventBus);
         modTabs.register(modEventBus);
         // You can also register event handlers here

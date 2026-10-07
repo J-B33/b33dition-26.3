@@ -14,6 +14,16 @@ public class modTabs {
         if (event.getTabKey() == CreativeModeTabs.BUILDING_BLOCKS) {
             event.accept(modItems.EXAMPLE_BLOCK_ITEM);
             event.accept(modItems.HARDENED_SPRUCE_ITEM);
+            event.accept(modItems.HARDENED_SPRUCE_PLANK_ITEM);
+            event.accept(modItems.HARDENED_SPRUCE_DOOR_ITEM);
+            event.accept(modItems.HARDENED_SPRUCE_CHEST_ITEM);
+            event.accept(modItems.HARDENED_SPRUCE_TRAPDOOR_ITEM);
+            event.accept(modItems.HARDENED_SPRUCE_SIGN_ITEM);
+            event.accept(modItems.HARDENED_SPRUCE_FENCE_ITEM);
+            event.accept(modItems.HARDENED_SPRUCE_FENCE_GATE_ITEM);
+            event.accept(modItems.HARDENED_SPRUCE_SLAB_ITEM);
+            event.accept(modItems.HARDENED_SPRUCE_STAIRS_ITEM);
+            event.accept(modItems.HARDENED_SPRUCE_BUTTON_ITEM);
         }
     }
 }
