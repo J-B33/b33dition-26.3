@@ -1,7 +1,7 @@
 {
   "variants": {
     "": {
-      "model": "b33dition:block/hardened_spruce_leaves"
+      "model": "b33dition:block/hardened_spruce/hardened_spruce_leaves"
     }
   }
 }

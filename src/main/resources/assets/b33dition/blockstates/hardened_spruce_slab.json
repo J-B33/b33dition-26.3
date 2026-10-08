@@ -1,13 +1,13 @@
 {
   "variants": {
     "type=bottom": {
-      "model": "b33dition:block/hardened_spruce_slab"
+      "model": "b33dition:block/hardened_spruce/hardened_spruce_slab"
     },
     "type=double": {
-      "model": "b33dition:block/hardened_spruce_planks"
+      "model": "b33dition:block/hardened_spruce/hardened_spruce_planks"
     },
     "type=top": {
-      "model": "b33dition:block/hardened_spruce_slab_top"
+      "model": "b33dition:block/hardened_spruce/hardened_spruce_slab_top"
     }
   }
 }
